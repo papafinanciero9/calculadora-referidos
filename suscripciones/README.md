@@ -12,6 +12,8 @@ npm run preview    # sirve dist/ (necesario para probar la PWA)
 
 `dist/` es estático y usa rutas relativas: funciona en la raíz de un dominio o en una subcarpeta. La instalación y el modo sin conexión requieren HTTPS.
 
+`npm run build:pages` genera la carpeta `espiral/` en la raíz del repositorio, que es la que sirve GitHub Pages en `/calculadora-referidos/espiral/`. Hay que repetirlo y subirla con cada cambio.
+
 Con `npm run preview` en marcha, `node tests/navegador.cjs http://localhost:4173/` recorre la app completa en Chromium (necesita Playwright).
 
 ## Estructura

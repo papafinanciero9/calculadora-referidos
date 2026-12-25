@@ -12,7 +12,8 @@ export default defineConfig(({ mode }) => {
     define: { __UNICO__: JSON.stringify(unico) },
     build: {
       target: ['es2022', 'safari16.4', 'chrome111'],
-      outDir: unico ? 'dist-unico' : 'dist',
+      outDir: unico ? 'dist-unico' : mode === 'pages' ? '../espiral' : 'dist',
+      emptyOutDir: true,
       ...(!unico && { rollupOptions: { input: ['index.html', 'widget.html'] } }),
     },
     plugins: [
